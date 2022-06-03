@@ -1,12 +1,12 @@
-<p align="center">
-Welcome to the CNVpytor wiki!
-
-</p>
 <p align="Center">
 <img src="https://raw.githubusercontent.com/abyzovlab/CNVpytor/master/cnvpytor/imgs/cnvpytor_w_640.png" alt="CNVpytor Logo">
 
 </p>
 
+<p align="center">
+Welcome to the CNVpytor wiki!
+
+</p>
 
 ***
 
