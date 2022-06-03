@@ -1,6 +1,6 @@
-<h3 align="center">
+<p align="center">
 Welcome to the CNVpytor wiki!
-</h3>
+</p>
 
 ***
 
@@ -10,7 +10,7 @@ CNVpytor is a Python package and command line tool for CNV/CNA analysis from dep
 Follow [CNVpytor Twitter account](https://twitter.com/cnvpytor).
 
 
-### Citing CNVpytor
+_**Citing CNVpytor**_
 
 CNVpytor: a tool for copy number variation detection and analysis from read depth and allele imbalance in whole-genome sequencing
 <br />Milovan Suvakov, Arijit Panda, Colin Diesh, Ian Holmes, Alexej Abyzov, GigaScience, Volume 10, Issue 11, November 2021, giab074
