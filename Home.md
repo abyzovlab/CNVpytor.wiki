@@ -10,6 +10,7 @@ Welcome to the CNVpytor wiki!
 
 ***
 
+# About
 
 CNVpytor is a Python package and command line tool for CNV/CNA analysis from depth-of-coverage by mapped reads developed in Abyzov Lab, Mayo Clinic.
 
